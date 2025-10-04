@@ -8,5 +8,7 @@ int main(int argc, char** argv){
     printf("Введите свое имя:\n");
     str = gets(str);
     printf("Привет, %s", str);
+    scanf("%s", str);
+    printf("Привет", str);
     return 0;
 }
